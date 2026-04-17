@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Casa Inteligente</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Casa Inteligente</h1>
+
+    <!-- SALA -->
+    <div class="ambiente">
+        <h2>Sala</h2>
+        <div class="ceu">
+            <div id="astroSala" class="astro lua"></div>
+        </div>
+        <div class="botoes">
+            <button onclick="ligar('sala')">Ligar</button>
+            <button onclick="desligar('sala')">Desligar</button>
+        </div>
+    </div>
+
+    <!-- COZINHA -->
+    <div class="ambiente">
+        <h2>Cozinha</h2>
+        <div class="ceu">
+            <div id="astroCozinha" class="astro lua"></div>
+        </div>
+        <div class="botoes">
+            <button onclick="ligar('cozinha')">Ligar</button>
+            <button onclick="desligar('cozinha')">Desligar</button>
+        </div>
+    </div>
+</div>
+
+<!-- MQTT -->
+<script src="mqttws31.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>

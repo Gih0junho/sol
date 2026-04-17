@@ -1,0 +1,80 @@
+﻿body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(#0f172a, #020617);
+    color: white;
+    text-align: center;
+}
+
+/* CONTAINER */
+.container {
+    padding: 20px;
+}
+
+/* AMBIENTE */
+.ambiente {
+    margin: 40px auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+/* CÉU */
+.ceu {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 20px;
+    margin: 10px 0;
+}
+
+/* SOL / LUA */
+.astro {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -100px;
+    transition: all 1.5s cubic-bezier(.5,1.6,.5,1);
+}
+
+/* SOL */
+.sol {
+    background: radial-gradient(circle, #FFD700, #FFA500);
+    box-shadow: 0 0 50px #FFD700;
+}
+
+/* LUA */
+.lua {
+    background: radial-gradient(circle, #ddd, #999);
+    box-shadow: 0 0 30px #aaa;
+}
+
+/* ANIMAÇÃO */
+.subir {
+    bottom: 100px;
+}
+
+.descer {
+    bottom: -120px;
+}
+
+/* BOTÕES */
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
